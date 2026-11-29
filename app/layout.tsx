@@ -18,7 +18,7 @@ export const metadata: Metadata = {
   creator: "Bookchaowalit",
   metadataBase: new URL(SITE),
   alternates: { canonical: "/" },
-  openGraph: { type: "website", title: "GitHub shelf | Bookchaowalit", description, siteName: "Bookchaowalit", ...SOCIAL_CARD.openGraph },
+  openGraph: { type: "website", url: SITE, title: "GitHub shelf | Bookchaowalit", description, siteName: "Bookchaowalit", ...SOCIAL_CARD.openGraph },
   twitter: SOCIAL_CARD.twitter,
   robots: { index: true, follow: true },
 };
