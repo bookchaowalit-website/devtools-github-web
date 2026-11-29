@@ -2,7 +2,7 @@
 
 A small shelf of hand-written repository records: search, filter by kind, and open one to read what it is and why it is on the shelf. No GitHub API.
 
-Live: https://github.bookchaowalit.com (deployed by Vercel CLI; it can lag `main`, see `PRODUCT.md`).
+Live: https://github.bookchaowalit.com (deployed by Vercel Git on push to `main`, see `PRODUCT.md`).
 
 ## What it does not do
 

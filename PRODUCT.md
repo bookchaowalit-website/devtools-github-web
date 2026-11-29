@@ -28,7 +28,10 @@ A portfolio visitor who wants context on a few repositories before clicking thro
 ## Live URL and deploy state
 
 - Live: https://github.bookchaowalit.com (HTTP 200 on 2026-10-23).
-- The Vercel project `bookchaowalit-github-frontend` was last deployed to production on 2026-10-15 (commit 8d4021d, before the Next 16.4.2 CVE patch). The CVE patch deploy is queued with the coordinator (Vercel free-plan deploy limit hit on 2026-10-23). Its Git link names the old repository `bookchaowalit/bookchaowalit-github-frontend`, so a push to `main` does not deploy: the L2 work stays undeployed until the owner reconnects Vercel Git to this repository (owner action D9). `NEXT_PUBLIC_SENTRY_DSN` is already set on the Vercel project (Sentry project `devtools-github-web`, org `personal-yu0`).
+- The Vercel project `bookchaowalit-github-frontend` is Git-linked to this repository with production branch `main`,
+  so a push to `main` starts a production deploy (production updates once the build succeeds) (verified 2026-11-28 via the Vercel API). On that date production was main HEAD ec096c2,
+  deployed via Vercel Git. CI and the Vercel deploy run separately. `NEXT_PUBLIC_SENTRY_DSN` is already set on the
+  Vercel project (Sentry project `devtools-github-web`, org `personal-yu0`).
 
 ## Boundaries
 
