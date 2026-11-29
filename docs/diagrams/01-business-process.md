@@ -10,7 +10,7 @@ Last reviewed: 2026-11-28 · commit `cd852ed`
 flowchart LR
   EDIT["Author edits lib/github-shelf.ts seedRepositories"] --> PR["push or PR to main"]
   PR --> CI["GitHub CI: lint, typecheck, tests with coverage gate, build, security scan (no deploy job)"]
-  PR -.->|"push to main, separate path"| VDEP["Vercel deploy: Vercel Git link deploys push to main (verified 2026-11-28)"]
+  PR -.->|"push to main, separate path"| VDEP["Vercel deploy: Vercel Git link builds each push to main, production updates when the build succeeds (verified 2026-11-28)"]
   CI --> BUILD["next build in CI: prebuild every /repos/id"]
   V["Visitor browser"] --> SHELF["GET / ?q= ?lens= (rendered per request, Reader shell)"]
   SEED["seedRepositories (7 records)"] --> SHELF
