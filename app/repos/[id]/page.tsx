@@ -1,7 +1,8 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import { RepositoryView } from "@/components/shelf-views";
+import { RepositoryView, SITE } from "@/components/shelf-views";
 import { getRepository, seedRepositories } from "@/lib/github-shelf";
+import { socialCard } from "../../../lib/social-card";
 
 // Every record is prebuilt; any other id is a 404.
 export const dynamicParams = false;
@@ -26,7 +27,9 @@ export async function generateMetadata({ params }: { params: Promise<{ id: strin
       description: repository.description,
       url,
       siteName: "Bookchaowalit",
+      ...socialCard(SITE).openGraph,
     },
+    twitter: { ...socialCard(SITE).twitter, title: repository.name + " | GitHub shelf", description: repository.description },
   };
 }
 
